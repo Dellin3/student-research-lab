@@ -17,8 +17,12 @@ export default function ResourcesPage() {
   function changeFilter(key, value) {
     const next = new URLSearchParams(params)
     next.delete('view')
-    if (value && value !== 'all' && value !== 'All formats') next.set(key, value)
-    else next.delete(key)
+    const defaultValue = { q: '', eligibility: 'all', format: 'All formats' }[key]
+    if (value === defaultValue) {
+      next.delete(key)
+    } else {
+      next.set(key, value)
+    }
     setParams(next, { replace: true, preventScrollReset: true })
   }
   return <><RouteSeo path="/resources" /><main id="main-content" className="resource-page">

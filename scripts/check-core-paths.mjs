@@ -54,6 +54,7 @@ try {
   assert.equal(countCards(page('/resources?eligibility=international')), 9)
   assert.equal(countCards(page('/resources?format=Remote')), 2)
   assert.equal(countCards(page('/resources?q=pRiMeS%20usa&format=Remote')), 1)
+  assert(page('/resources?q=crowdmath%20remote%20community').includes('id="program-crowdmath"'))
   assert.equal(countCards(page('/resources?format=Varies%20by%20project')), 3)
   assert.equal(countCards(page('/resources?eligibility=invalid&format=invalid')), 15)
   const empty = page('/resources?q=no-such-program-xyz')
