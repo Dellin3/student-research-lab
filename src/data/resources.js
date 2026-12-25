@@ -78,6 +78,7 @@ export const PROGRAMS = [
   },
   {
     "id": "ucsc-sip",
+    "searchAliases": ["UCSC", "UC Santa Cruz"],
     "title": "Science Internship Program (SIP)",
     "organization": "University of California, Santa Cruz",
     "subject": "Sciences, engineering, social sciences & humanities",
@@ -96,6 +97,7 @@ export const PROGRAMS = [
   },
   {
     "id": "ucsb-rmp",
+    "searchAliases": ["UCSB", "UC Santa Barbara"],
     "title": "Research Mentorship Program (RMP)",
     "organization": "University of California, Santa Barbara",
     "subject": "Sciences, engineering, social sciences & humanities",
@@ -113,6 +115,7 @@ export const PROGRAMS = [
   },
   {
     "id": "ucsb-sra",
+    "searchAliases": ["UCSB", "UC Santa Barbara"],
     "title": "Summer Research Academies (SRA)",
     "organization": "University of California, Santa Barbara",
     "subject": "Sciences, social sciences & humanities",
@@ -130,6 +133,7 @@ export const PROGRAMS = [
   },
   {
     "id": "garcia",
+    "searchAliases": ["SBU"],
     "title": "Garcia Summer Research Program",
     "organization": "Stony Brook University · Garcia Center",
     "subject": "Materials science & engineering",
@@ -148,6 +152,7 @@ export const PROGRAMS = [
   },
   {
     "id": "rockefeller",
+    "searchAliases": ["SSRP"],
     "title": "Summer Science Research Program",
     "organization": "The Rockefeller University · RockEDU",
     "subject": "Laboratory science",
@@ -165,6 +170,7 @@ export const PROGRAMS = [
   },
   {
     "id": "assip",
+    "searchAliases": ["GMU"],
     "title": "Aspiring Scientists Summer Internship Program",
     "fullName": "ASSIP",
     "organization": "George Mason University",
@@ -200,6 +206,7 @@ export const PROGRAMS = [
   },
   {
     "id": "bu-rise",
+    "searchAliases": ["BU"],
     "title": "Research in Science & Engineering (RISE)",
     "organization": "Boston University",
     "subject": "Science & engineering",
@@ -235,6 +242,7 @@ export const PROGRAMS = [
   },
   {
     "id": "stonybrook-simons",
+    "searchAliases": ["SBU"],
     "title": "Simons Summer Research Program",
     "organization": "Stony Brook University",
     "subject": "Science, mathematics & engineering",
@@ -252,6 +260,7 @@ export const PROGRAMS = [
   },
   {
     "id": "clark",
+    "searchAliases": ["TTU"],
     "title": "Anson L. Clark Scholars Program",
     "organization": "Texas Tech University",
     "subject": "Science, engineering & other offered disciplines",
